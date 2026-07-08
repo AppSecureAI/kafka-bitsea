@@ -1,0 +1,1029 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Curator Pro",
+          "informationUri": "https://github.com/Bitsea/Curator-Pro",
+          "version": "0.74.0",
+          "rules": [
+            {
+              "id": "GHSA-6FMV-XXPF-W3CW",
+              "name": "GHSA-6FMV-XXPF-W3CW",
+              "shortDescription": {
+                "text": "GHSA-6FMV-XXPF-W3CW vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-6FMV-XXPF-W3CW",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-6FMV-XXPF-W3CW",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-C3FC-8QFF-9HWX",
+              "name": "GHSA-C3FC-8QFF-9HWX",
+              "shortDescription": {
+                "text": "GHSA-C3FC-8QFF-9HWX vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-C3FC-8QFF-9HWX",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-C3FC-8QFF-9HWX",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-3PXV-7CMR-FJR4",
+              "name": "GHSA-3PXV-7CMR-FJR4",
+              "shortDescription": {
+                "text": "GHSA-3PXV-7CMR-FJR4 vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-3PXV-7CMR-FJR4",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-3PXV-7CMR-FJR4",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-6HG6-V5C8-FPHQ",
+              "name": "GHSA-6HG6-V5C8-FPHQ",
+              "shortDescription": {
+                "text": "GHSA-6HG6-V5C8-FPHQ vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-6HG6-V5C8-FPHQ",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-6HG6-V5C8-FPHQ",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-J3RV-43J4-C7QM",
+              "name": "GHSA-J3RV-43J4-C7QM",
+              "shortDescription": {
+                "text": "GHSA-J3RV-43J4-C7QM vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-J3RV-43J4-C7QM",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-J3RV-43J4-C7QM",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-355H-QMC2-WPWF",
+              "name": "GHSA-355H-QMC2-WPWF",
+              "shortDescription": {
+                "text": "GHSA-355H-QMC2-WPWF vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-355H-QMC2-WPWF",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-355H-QMC2-WPWF",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-5JMJ-H7XM-6Q6V",
+              "name": "GHSA-5JMJ-H7XM-6Q6V",
+              "shortDescription": {
+                "text": "GHSA-5JMJ-H7XM-6Q6V vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-5JMJ-H7XM-6Q6V",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-5JMJ-H7XM-6Q6V",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-RMJ7-2VXQ-3G9F",
+              "name": "GHSA-RMJ7-2VXQ-3G9F",
+              "shortDescription": {
+                "text": "GHSA-RMJ7-2VXQ-3G9F vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-RMJ7-2VXQ-3G9F",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-RMJ7-2VXQ-3G9F",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-WG6Q-6289-32HP",
+              "name": "GHSA-WG6Q-6289-32HP",
+              "shortDescription": {
+                "text": "GHSA-WG6Q-6289-32HP vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-WG6Q-6289-32HP",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-WG6Q-6289-32HP",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-445C-VH5M-36RJ",
+              "name": "GHSA-445C-VH5M-36RJ",
+              "shortDescription": {
+                "text": "GHSA-445C-VH5M-36RJ vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-445C-VH5M-36RJ",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-445C-VH5M-36RJ",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-72HV-8253-57QQ",
+              "name": "GHSA-72HV-8253-57QQ",
+              "shortDescription": {
+                "text": "GHSA-72HV-8253-57QQ vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-72HV-8253-57QQ",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-72HV-8253-57QQ",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-XXH7-FCF3-RJ7F",
+              "name": "GHSA-XXH7-FCF3-RJ7F",
+              "shortDescription": {
+                "text": "GHSA-XXH7-FCF3-RJ7F vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-XXH7-FCF3-RJ7F",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-XXH7-FCF3-RJ7F",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-574F-3G2M-X479",
+              "name": "GHSA-574F-3G2M-X479",
+              "shortDescription": {
+                "text": "GHSA-574F-3G2M-X479 vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-574F-3G2M-X479",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-574F-3G2M-X479",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-CJ8J-37RH-8475",
+              "name": "GHSA-CJ8J-37RH-8475",
+              "shortDescription": {
+                "text": "GHSA-CJ8J-37RH-8475 vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-CJ8J-37RH-8475",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-CJ8J-37RH-8475",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-WJPW-4J6X-6RWH",
+              "name": "GHSA-WJPW-4J6X-6RWH",
+              "shortDescription": {
+                "text": "GHSA-WJPW-4J6X-6RWH vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-WJPW-4J6X-6RWH",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-WJPW-4J6X-6RWH",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-HGJ6-7826-R7M5",
+              "name": "GHSA-HGJ6-7826-R7M5",
+              "shortDescription": {
+                "text": "GHSA-HGJ6-7826-R7M5 vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-HGJ6-7826-R7M5",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-HGJ6-7826-R7M5",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-VRPQ-QP53-QV56",
+              "name": "GHSA-VRPQ-QP53-QV56",
+              "shortDescription": {
+                "text": "GHSA-VRPQ-QP53-QV56 vulnerability"
+              },
+              "helpUri": "https://github.com/advisories/GHSA-VRPQ-QP53-QV56",
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "cve": "GHSA-VRPQ-QP53-QV56",
+                "severity": "UNKNOWN",
+                "source": "osv.dev",
+                "tags": [
+                  "security",
+                  "vulnerability"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "properties": {
+        "project": "kafka2",
+        "projectVersion": "4.2.0",
+        "componentCount": 283,
+        "vulnerabilityCount": 17,
+        "generatedAt": "2026-07-08T18:13:29.531Z"
+      },
+      "results": [
+        {
+          "ruleId": "GHSA-6FMV-XXPF-W3CW",
+          "ruleIndex": 0,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-6FMV-XXPF-W3CW affects org.codehaus.plexus:plexus-utils@3.5.1 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.codehaus.plexus/plexus-utils@3.5.1"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.codehaus.plexus:plexus-utils@3.5.1",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-6FMV-XXPF-W3CW::pkg:maven/org.codehaus.plexus/plexus-utils@3.5.1"
+          },
+          "properties": {
+            "cve": "GHSA-6FMV-XXPF-W3CW",
+            "packageName": "org.codehaus.plexus:plexus-utils",
+            "packageVersion": "3.5.1",
+            "purl": "pkg:maven/org.codehaus.plexus/plexus-utils@3.5.1",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-C3FC-8QFF-9HWX",
+          "ruleIndex": 1,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-C3FC-8QFF-9HWX affects org.bouncycastle:bcprov-jdk18on@1.80 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.80"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.bouncycastle:bcprov-jdk18on@1.80",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-C3FC-8QFF-9HWX::pkg:maven/org.bouncycastle/bcprov-jdk18on@1.80"
+          },
+          "properties": {
+            "cve": "GHSA-C3FC-8QFF-9HWX",
+            "packageName": "org.bouncycastle:bcprov-jdk18on",
+            "packageVersion": "1.80",
+            "purl": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.80",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-3PXV-7CMR-FJR4",
+          "ruleIndex": 2,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-3PXV-7CMR-FJR4 affects org.apache.logging.log4j:log4j-core@2.25.3 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.apache.logging.log4j/log4j-core@2.25.3"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.apache.logging.log4j:log4j-core@2.25.3",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-3PXV-7CMR-FJR4::pkg:maven/org.apache.logging.log4j/log4j-core@2.25.3"
+          },
+          "properties": {
+            "cve": "GHSA-3PXV-7CMR-FJR4",
+            "packageName": "org.apache.logging.log4j:log4j-core",
+            "packageVersion": "2.25.3",
+            "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.25.3",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-6HG6-V5C8-FPHQ",
+          "ruleIndex": 3,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-6HG6-V5C8-FPHQ affects org.apache.logging.log4j:log4j-core@2.25.3 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.apache.logging.log4j/log4j-core@2.25.3"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.apache.logging.log4j:log4j-core@2.25.3",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-6HG6-V5C8-FPHQ::pkg:maven/org.apache.logging.log4j/log4j-core@2.25.3"
+          },
+          "properties": {
+            "cve": "GHSA-6HG6-V5C8-FPHQ",
+            "packageName": "org.apache.logging.log4j:log4j-core",
+            "packageVersion": "2.25.3",
+            "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.25.3",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-J3RV-43J4-C7QM",
+          "ruleIndex": 4,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-J3RV-43J4-C7QM affects com.fasterxml.jackson.core:jackson-databind@2.19.2 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "com.fasterxml.jackson.core:jackson-databind@2.19.2",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-J3RV-43J4-C7QM::pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2"
+          },
+          "properties": {
+            "cve": "GHSA-J3RV-43J4-C7QM",
+            "packageName": "com.fasterxml.jackson.core:jackson-databind",
+            "packageVersion": "2.19.2",
+            "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-355H-QMC2-WPWF",
+          "ruleIndex": 5,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-355H-QMC2-WPWF affects org.eclipse.jetty:jetty-http@12.0.22 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.eclipse.jetty/jetty-http@12.0.22"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.eclipse.jetty:jetty-http@12.0.22",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-355H-QMC2-WPWF::pkg:maven/org.eclipse.jetty/jetty-http@12.0.22"
+          },
+          "properties": {
+            "cve": "GHSA-355H-QMC2-WPWF",
+            "packageName": "org.eclipse.jetty:jetty-http",
+            "packageVersion": "12.0.22",
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-http@12.0.22",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-5JMJ-H7XM-6Q6V",
+          "ruleIndex": 6,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-5JMJ-H7XM-6Q6V affects com.fasterxml.jackson.core:jackson-databind@2.19.2 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "com.fasterxml.jackson.core:jackson-databind@2.19.2",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-5JMJ-H7XM-6Q6V::pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2"
+          },
+          "properties": {
+            "cve": "GHSA-5JMJ-H7XM-6Q6V",
+            "packageName": "com.fasterxml.jackson.core:jackson-databind",
+            "packageVersion": "2.19.2",
+            "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-RMJ7-2VXQ-3G9F",
+          "ruleIndex": 7,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-RMJ7-2VXQ-3G9F affects com.fasterxml.jackson.core:jackson-databind@2.19.2 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "com.fasterxml.jackson.core:jackson-databind@2.19.2",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-RMJ7-2VXQ-3G9F::pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2"
+          },
+          "properties": {
+            "cve": "GHSA-RMJ7-2VXQ-3G9F",
+            "packageName": "com.fasterxml.jackson.core:jackson-databind",
+            "packageVersion": "2.19.2",
+            "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-WG6Q-6289-32HP",
+          "ruleIndex": 8,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-WG6Q-6289-32HP affects org.bouncycastle:bcpkix-jdk18on@1.80 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.80"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.bouncycastle:bcpkix-jdk18on@1.80",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-WG6Q-6289-32HP::pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.80"
+          },
+          "properties": {
+            "cve": "GHSA-WG6Q-6289-32HP",
+            "packageName": "org.bouncycastle:bcpkix-jdk18on",
+            "packageVersion": "1.80",
+            "purl": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.80",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-445C-VH5M-36RJ",
+          "ruleIndex": 9,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-445C-VH5M-36RJ affects org.apache.logging.log4j:log4j-core@2.25.3 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.apache.logging.log4j/log4j-core@2.25.3"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.apache.logging.log4j:log4j-core@2.25.3",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-445C-VH5M-36RJ::pkg:maven/org.apache.logging.log4j/log4j-core@2.25.3"
+          },
+          "properties": {
+            "cve": "GHSA-445C-VH5M-36RJ",
+            "packageName": "org.apache.logging.log4j:log4j-core",
+            "packageVersion": "2.25.3",
+            "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.25.3",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-72HV-8253-57QQ",
+          "ruleIndex": 10,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-72HV-8253-57QQ affects com.fasterxml.jackson.core:jackson-core@2.19.2 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.2"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "com.fasterxml.jackson.core:jackson-core@2.19.2",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-72HV-8253-57QQ::pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.2"
+          },
+          "properties": {
+            "cve": "GHSA-72HV-8253-57QQ",
+            "packageName": "com.fasterxml.jackson.core:jackson-core",
+            "packageVersion": "2.19.2",
+            "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.2",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-XXH7-FCF3-RJ7F",
+          "ruleIndex": 11,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-XXH7-FCF3-RJ7F affects org.eclipse.jetty:jetty-server@12.0.22 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.eclipse.jetty/jetty-server@12.0.22"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.eclipse.jetty:jetty-server@12.0.22",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-XXH7-FCF3-RJ7F::pkg:maven/org.eclipse.jetty/jetty-server@12.0.22"
+          },
+          "properties": {
+            "cve": "GHSA-XXH7-FCF3-RJ7F",
+            "packageName": "org.eclipse.jetty:jetty-server",
+            "packageVersion": "12.0.22",
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-server@12.0.22",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-574F-3G2M-X479",
+          "ruleIndex": 12,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-574F-3G2M-X479 affects org.bouncycastle:bcprov-jdk18on@1.80 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.80"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.bouncycastle:bcprov-jdk18on@1.80",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-574F-3G2M-X479::pkg:maven/org.bouncycastle/bcprov-jdk18on@1.80"
+          },
+          "properties": {
+            "cve": "GHSA-574F-3G2M-X479",
+            "packageName": "org.bouncycastle:bcprov-jdk18on",
+            "packageVersion": "1.80",
+            "purl": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.80",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-CJ8J-37RH-8475",
+          "ruleIndex": 13,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-CJ8J-37RH-8475 affects org.bouncycastle:bcpg-jdk18on@1.80 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.bouncycastle/bcpg-jdk18on@1.80"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.bouncycastle:bcpg-jdk18on@1.80",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-CJ8J-37RH-8475::pkg:maven/org.bouncycastle/bcpg-jdk18on@1.80"
+          },
+          "properties": {
+            "cve": "GHSA-CJ8J-37RH-8475",
+            "packageName": "org.bouncycastle:bcpg-jdk18on",
+            "packageVersion": "1.80",
+            "purl": "pkg:maven/org.bouncycastle/bcpg-jdk18on@1.80",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-WJPW-4J6X-6RWH",
+          "ruleIndex": 14,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-WJPW-4J6X-6RWH affects org.eclipse.jetty:jetty-http@12.0.22 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.eclipse.jetty/jetty-http@12.0.22"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.eclipse.jetty:jetty-http@12.0.22",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-WJPW-4J6X-6RWH::pkg:maven/org.eclipse.jetty/jetty-http@12.0.22"
+          },
+          "properties": {
+            "cve": "GHSA-WJPW-4J6X-6RWH",
+            "packageName": "org.eclipse.jetty:jetty-http",
+            "packageVersion": "12.0.22",
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-http@12.0.22",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-HGJ6-7826-R7M5",
+          "ruleIndex": 15,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-HGJ6-7826-R7M5 affects com.fasterxml.jackson.core:jackson-databind@2.19.2 (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "com.fasterxml.jackson.core:jackson-databind@2.19.2",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-HGJ6-7826-R7M5::pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2"
+          },
+          "properties": {
+            "cve": "GHSA-HGJ6-7826-R7M5",
+            "packageName": "com.fasterxml.jackson.core:jackson-databind",
+            "packageVersion": "2.19.2",
+            "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.2",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        },
+        {
+          "ruleId": "GHSA-VRPQ-QP53-QV56",
+          "ruleIndex": 16,
+          "level": "warning",
+          "message": {
+            "text": "GHSA-VRPQ-QP53-QV56 affects org.eclipse.jgit:org.eclipse.jgit@7.2.0.202503040940-r (UNKNOWN)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "pkg:maven/org.eclipse.jgit/org.eclipse.jgit@7.2.0.202503040940-r"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "org.eclipse.jgit:org.eclipse.jgit@7.2.0.202503040940-r",
+                  "kind": "module"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "curatorpro/componentVuln": "GHSA-VRPQ-QP53-QV56::pkg:maven/org.eclipse.jgit/org.eclipse.jgit@7.2.0.202503040940-r"
+          },
+          "properties": {
+            "cve": "GHSA-VRPQ-QP53-QV56",
+            "packageName": "org.eclipse.jgit:org.eclipse.jgit",
+            "packageVersion": "7.2.0.202503040940-r",
+            "purl": "pkg:maven/org.eclipse.jgit/org.eclipse.jgit@7.2.0.202503040940-r",
+            "severity": "UNKNOWN",
+            "source": "osv.dev",
+            "vexStatus": "affected",
+            "tags": [
+              "security",
+              "vulnerability"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
