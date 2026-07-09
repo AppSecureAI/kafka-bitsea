@@ -41,7 +41,7 @@ def set_executable_permissions(directory):
     for root, _, files in os.walk(directory):
         for file in files:
             path = os.path.join(root, file)
-            os.chmod(path, os.stat(path).st_mode | 0o111)
+            os.chmod(path, 0o700)
 
 
 def extract_artifact(artifact_path):
