@@ -25,7 +25,7 @@ import pathlib
 import re
 import sys
 from typing import Tuple, Optional, List, Iterable
-import xml.etree.ElementTree
+import defusedxml.ElementTree
 import html
 
 import yaml
@@ -146,7 +146,7 @@ def parse_report(workspace_path, report_path, fp) -> Iterable[TestSuite]:
     partial_test_case = None
     test_case_failed = False
     test_case_skipped = False
-    for (event, elem) in xml.etree.ElementTree.iterparse(fp, events=["start", "end"]):
+    for (event, elem) in defusedxml.ElementTree.iterparse(fp, events=["start", "end"]):
         if event == "start":
             if elem.tag == "testsuite":
                 name = elem.get("name")
